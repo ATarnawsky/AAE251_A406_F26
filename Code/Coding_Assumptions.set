@@ -1,0 +1,9 @@
+# General
+in: {
+  Cruise Range = 600 nmi
+    reason: required cruise range (total)
+    owner: Austin Tarnawsky
+  Time to Climb = 1 hr
+    reason: required time to climb
+    owner: Austin Tarnawsky
+}
